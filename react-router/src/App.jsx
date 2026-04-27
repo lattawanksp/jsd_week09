@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
 import ProductsDetail from "./pages/ProductDetail";
+import Contact from "./pages/Contact";
 
 const router = createBrowserRouter([
   {
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
       {
         path: "products/:productId",
         element: <ProductsDetail />,
+      },
+      {
+        path: "contact",
+        element: <Contact />,
       },
     ],
   },

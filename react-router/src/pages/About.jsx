@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function About() {
   return (
     <div className="text-center p-4 bg-amber-50 rounded-md shadow-md">
@@ -5,6 +7,9 @@ export default function About() {
       <p className="text-black">
         This is a simple React app demonstrating the use of React Router.
       </p>
+      <div className="mt-4">
+        <Link to="/home"> 🔙 Back to Home</Link>
+      </div>
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { products } from "../mock-data/products";
 
 export default function Products() {
@@ -32,6 +32,9 @@ export default function Products() {
             </div>
           </div>
         ))}
+      </div>
+      <div className="mt-4 flex justify-center">
+        <Link to="/home"> 🔙 Back to Home</Link>
       </div>
     </div>
   );
